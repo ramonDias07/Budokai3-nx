@@ -8,7 +8,7 @@ input_vibracion_fuerza = 0.250000
 b3_tempo_jogo_fps = 40
 b3_perfil = "performance"
 b3_perfil_performance = "sombras=true"
-b3_traducao_ptbr = true
+b3_traducao_ptbr = false
 b3_deko_bloom = false
 b3_limite_fps_luta = 40
 b3_gpu_boost = true
