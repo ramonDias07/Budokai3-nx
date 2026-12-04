@@ -1,4 +1,4 @@
-Release do **Budokai3-nx** correspondente ao **B3deko 0.1.63**. Parte da [v0.1.62-installer](https://github.com/ramonDias07/Budokai3-nx/releases/tag/v0.1.62-installer) e acrescenta um arquivo de nomes das conquistas para lojas de ports como a [PortZone](https://github.com/JohnUzoka/portzone-nx).
+Atualização do **B3deko 0.1.63**, publicada em 04/12 dentro da própria [v0.1.62-installer](https://github.com/ramonDias07/Budokai3-nx/releases/tag/v0.1.62-installer) (sem release nova). Acrescenta um arquivo de nomes das conquistas para lojas de ports como a [PortZone](https://github.com/JohnUzoka/portzone-nx).
 
 ## Novidade
 
@@ -11,7 +11,7 @@ Nada mais mudou em relação à 0.1.62.
 
 Igual à da v0.1.62-installer. Só Windows 10/11 x64.
 
-1. Baixe `B3deko-0.1.63.zip` e extraia.
+1. Baixe `B3deko-0.1.62.zip` (já com o B3.nro 0.1.63) e extraia.
 2. Rode `B3deko-Installer.exe` e escolha o seu `.iso` **USA/Japan de Xbox 360** do *Dragon Ball Z Budokai HD Collection*.
 3. Copie a pasta `switch` criada em `sd\` para a raiz do cartão SD.
 
