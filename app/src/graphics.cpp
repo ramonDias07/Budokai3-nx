@@ -433,7 +433,7 @@ class DekoCommandProcessor final : public CommandProcessor {
     }
     render_ = std::make_unique<x360::RenderDk>(*provider, memory_);
     diagnostic_ = REXCVAR_GET(b3_deko_diagnostico);
-    REXLOG_INFO("[B3 Deko build] 0.1.63: achievements/names.toml for PortZone; 0.1.62 log_to_file switch");
+    REXLOG_INFO("[B3 Deko build] 0.1.62: achievements/names.toml for PortZone; 0.1.62 log_to_file switch");
     direct_composite_ = REXCVAR_GET(b3_deko_copia_final);
     REXLOG_INFO("Xenos/Deko: copia final sem FXAA {}", direct_composite_ ? "ativada" : "desativada");
     if (diagnostic_) {

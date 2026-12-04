@@ -1,4 +1,4 @@
-Atualização do **B3deko 0.1.63**, publicada em 04/12 dentro da própria [v0.1.62-installer](https://github.com/ramonDias07/Budokai3-nx/releases/tag/v0.1.62-installer) (sem release nova). Acrescenta um arquivo de nomes das conquistas para lojas de ports como a [PortZone](https://github.com/JohnUzoka/portzone-nx).
+Atualização de 04/12 do **B3deko 0.1.62**, publicada em 04/12 dentro da própria [v0.1.62-installer](https://github.com/ramonDias07/Budokai3-nx/releases/tag/v0.1.62-installer) (sem release nova). Acrescenta um arquivo de nomes das conquistas para lojas de ports como a [PortZone](https://github.com/JohnUzoka/portzone-nx).
 
 ## Novidade
 
@@ -11,15 +11,15 @@ Nada mais mudou em relação à 0.1.62.
 
 Igual à da v0.1.62-installer. Só Windows 10/11 x64.
 
-1. Baixe `B3deko-0.1.62.zip` (já com o B3.nro 0.1.63) e extraia.
+1. Baixe `B3deko-0.1.62.zip` (já com o B3.nro atualizado em 04/12) e extraia.
 2. Rode `B3deko-Installer.exe` e escolha o seu `.iso` **USA/Japan de Xbox 360** do *Dragon Ball Z Budokai HD Collection*.
 3. Copie a pasta `switch` criada em `sd\` para a raiz do cartão SD.
 
-**Para atualizar a partir da 0.1.62 basta trocar o `B3.nro`** em `/switch/B3deko/`. Preserve a pasta `budokai3/` (saves) e o seu `budokai3.toml`.
+**Para atualizar a partir do zip anterior basta trocar o `B3.nro`** em `/switch/B3deko/`. Preserve a pasta `budokai3/` (saves) e o seu `budokai3.toml`.
 
 ## Teste no console
 
-O código da 0.1.63 foi testado no Switch físico: o jogo abre normalmente e grava o `names.toml` com as 43 conquistas (1000 pontos), validado como TOML.
+O código desta atualização foi testado no Switch físico: o jogo abre normalmente e grava o `names.toml` com as 43 conquistas (1000 pontos), validado como TOML.
 
 ## Reportar bugs
 
