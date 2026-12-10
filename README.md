@@ -6,6 +6,38 @@ Port homebrew não oficial de **Dragon Ball Z: Budokai 3 HD** para Nintendo Swit
 
 Para jogar, baixe `B3deko-0.1.62.zip` na release e use o instalador de um arquivo (veja [Instalar](#instalar)). Ele monta a pasta do SD **no seu PC, a partir do seu próprio disco**: nenhum arquivo do jogo e nenhum shader derivado dele é distribuído aqui.
 
+## Créditos e referências
+
+**Como eu trabalho:** na verdade sou mais um Dr. Frankenstein. Pego técnicas e partes de vários ports, encaixo e crio o que ainda falta para cada jogo rodar. Os maiores ganhos vêm de quem cria do zero: **ChanseyIsTheBest** (a base renut_nx, por trás de quase todos os ports novos de 360) e **StevensND** (NFSMW-NX, LM-NX, Gears-NX e anos de mods e patches de 60 fps para Switch). Sem eles, quase nada aqui rodaria tão bem, nem chegaria aqui tão rápido. Obrigado! Este port parte do port para PC do NovaPowers, com o trabalho do StevensND no renderizador do NFSMW e partes do LoS1-nx, do SA2-nx (ChanseyIsTheBest) e do reNut.
+
+> **How I work:** honestly, I'm more of a Dr. Frankenstein. I take techniques and pieces from many ports, fit them together, and create whatever is still missing for each game to run. The biggest gains come from people who build things from scratch: **ChanseyIsTheBest** (the renut_nx base behind almost all the new 360 ports) and **StevensND** (NFSMW-NX, LM-NX, Gears-NX, and years of Switch mods and 60 fps patches). Without them, almost nothing here would run as well as it does, or get here so fast. Thank you! This port starts from NovaPowers' PC port, with StevensND's NFSMW renderer work and pieces from LoS1-nx, SA2-nx (ChanseyIsTheBest) and reNut.
+
+### Jogo original
+
+- **Dragon Ball Z: Budokai 3** foi desenvolvido pela **Dimps** e publicado pela **Bandai** no Japão e pela **Atari** na América do Norte e na Europa (PlayStation 2, 2004).
+- **Dragon Ball Z: Budokai HD Collection** (Xbox 360 e PlayStation 3, 2012), a edição usada como base deste port, foi publicada pela **Namco Bandai Games**, hoje **Bandai Namco Entertainment**.
+- **Dragon Ball** foi criado por **Akira Toriyama**. O mangá é publicado pela **Shueisha** e a série animada é produzida pela **Toei Animation**. ©BIRD STUDIO/SHUEISHA, TOEI ANIMATION.
+
+O jogo, os personagens, a arte, a música, as vozes e o design pertencem a essas empresas e às equipes que os criaram. Se você gosta deste port, apoie as versões oficiais.
+
+### Port e ferramentas
+
+- **NovaPowers** pelo port original para PC e pela base de recompilação. [DBZ-Budokai-3-HD-Collection](https://github.com/novapowers0/DBZ-Budokai-3-HD-Collection)
+- **Tom Clay, colaboradores do Xenia e nx-mod** pelo recompilador, runtime e suporte ao Switch. [ReXGlue](https://github.com/rexglue/rexglue-sdk) · [ReXGlue SDK NX](https://github.com/nx-mod/rexglue-sdk-nx)
+- **StevensND** pelo trabalho no renderizador Deko/NFSMW e pelas rotinas reutilizadas de shaders, desenho e cache. [nfsmw-nx](https://github.com/StevensND/nfsmw-nx)
+- **FurryLilManChild**, **ChanseyIsTheBest**, **masterspike52** e colaboradores pelos projetos LoS1-nx, SA2-nx e reNut. O extrator XDVDFS e a adaptação SPIR-V para GLSL/Deko vieram da árvore do LoS1-nx. [LoS1-nx](https://github.com/FurryLilManChild/LoS1-nx) · [sa2-nx](https://github.com/ChanseyIsTheBest/sa2-nx)
+- **hedge-dev**, **devkitPro** e **Khronos** pelas ferramentas usadas na tradução de shaders. [XenosRecomp](https://github.com/hedge-dev/XenosRecomp) · [uam](https://github.com/devkitPro/uam) · [SPIRV-Cross](https://github.com/KhronosGroup/SPIRV-Cross)
+
+### Tradução PT-BR
+
+- **TheRalf** pela tradução de fãs em português do Brasil do *Dragon Ball Z: Budokai 3* de PS2 (patch v1.2). Ela foi feita à moda antiga, redesenhando à mão diálogos, menus, cápsulas e gráficos, e levou muito tempo. O mérito da tradução é todo dele. O port converte esse trabalho para a versão HD e o oferece pronto, como pacote anexado à release, para quem joga não precisar da ISO de PS2 nem do patch.
+
+### Ferramentas embutidas no instalador
+
+O `B3deko-Installer.exe` carrega **ReXGlue**, **XenosRecomp**, **DirectX Shader Compiler** (Microsoft), **SPIRV-Cross**, **uam**, o runtime do **LLVM-MinGW**, **Python** e **PyInstaller**. Nenhuma delas é afiliada a este projeto; os textos das licenças estão em [`licenses/`](licenses/).
+
+Veja de onde veio cada parte e como outros ports tratam instalação e dados originais em [Referências](docs/referencias.md).
+
 ## Instalar
 
 Só Windows 10/11 x64. Não precisa de Python, devkitPro nem compilador.
@@ -92,34 +124,6 @@ Menu principal com a tradução PT-BR opcional (tradução de TheRalf), capturad
 Sugestões e pull requests de otimização são bem-vindos. Se você testar no console, conte o que funcionou e abra uma issue caso encontre um problema. Inclua a versão do port, a cena, o perfil gráfico, os clocks do console e, se possível, o trecho relevante do log. Para propor uma otimização, inclua medições antes e depois na mesma cena. [Issues](https://github.com/ramonDias07/Budokai3-nx/issues) · [Contribuidores](CONTRIBUTORS.md)
 
 Se o projeto foi útil, deixe uma estrela no GitHub para acompanhar o repositório.
-
-## Créditos e referências
-
-### Jogo original
-
-- **Dragon Ball Z: Budokai 3** foi desenvolvido pela **Dimps** e publicado pela **Bandai** no Japão e pela **Atari** na América do Norte e na Europa (PlayStation 2, 2004).
-- **Dragon Ball Z: Budokai HD Collection** (Xbox 360 e PlayStation 3, 2012), a edição usada como base deste port, foi publicada pela **Namco Bandai Games**, hoje **Bandai Namco Entertainment**.
-- **Dragon Ball** foi criado por **Akira Toriyama**. O mangá é publicado pela **Shueisha** e a série animada é produzida pela **Toei Animation**. ©BIRD STUDIO/SHUEISHA, TOEI ANIMATION.
-
-O jogo, os personagens, a arte, a música, as vozes e o design pertencem a essas empresas e às equipes que os criaram. Se você gosta deste port, apoie as versões oficiais.
-
-### Port e ferramentas
-
-- **NovaPowers** pelo port original para PC e pela base de recompilação. [DBZ-Budokai-3-HD-Collection](https://github.com/novapowers0/DBZ-Budokai-3-HD-Collection)
-- **Tom Clay, colaboradores do Xenia e nx-mod** pelo recompilador, runtime e suporte ao Switch. [ReXGlue](https://github.com/rexglue/rexglue-sdk) · [ReXGlue SDK NX](https://github.com/nx-mod/rexglue-sdk-nx)
-- **StevensND** pelo trabalho no renderizador Deko/NFSMW e pelas rotinas reutilizadas de shaders, desenho e cache. [nfsmw-nx](https://github.com/StevensND/nfsmw-nx)
-- **FurryLilManChild**, **ChanseyIsTheBest**, **masterspike52** e colaboradores pelos projetos LoS1-nx, SA2-nx e reNut. O extrator XDVDFS e a adaptação SPIR-V para GLSL/Deko vieram da árvore do LoS1-nx. [LoS1-nx](https://github.com/FurryLilManChild/LoS1-nx) · [sa2-nx](https://github.com/ChanseyIsTheBest/sa2-nx)
-- **hedge-dev**, **devkitPro** e **Khronos** pelas ferramentas usadas na tradução de shaders. [XenosRecomp](https://github.com/hedge-dev/XenosRecomp) · [uam](https://github.com/devkitPro/uam) · [SPIRV-Cross](https://github.com/KhronosGroup/SPIRV-Cross)
-
-### Tradução PT-BR
-
-- **TheRalf** pela tradução de fãs em português do Brasil do *Dragon Ball Z: Budokai 3* de PS2 (patch v1.2). Ela foi feita à moda antiga, redesenhando à mão diálogos, menus, cápsulas e gráficos, e levou muito tempo. O mérito da tradução é todo dele. O port converte esse trabalho para a versão HD e o oferece pronto, como pacote anexado à release, para quem joga não precisar da ISO de PS2 nem do patch.
-
-### Ferramentas embutidas no instalador
-
-O `B3deko-Installer.exe` carrega **ReXGlue**, **XenosRecomp**, **DirectX Shader Compiler** (Microsoft), **SPIRV-Cross**, **uam**, o runtime do **LLVM-MinGW**, **Python** e **PyInstaller**. Nenhuma delas é afiliada a este projeto; os textos das licenças estão em [`licenses/`](licenses/).
-
-Veja de onde veio cada parte e como outros ports tratam instalação e dados originais em [Referências](docs/referencias.md).
 
 ## English overview
 
