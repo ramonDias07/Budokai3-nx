@@ -1,0 +1,14 @@
+{
+  "$schema": "https://recomp.fyi/schema/v1.json",
+  "game": "Dragon Ball Z: Budokai 3",
+  "wikidata": "Q3038707",
+  "system": "Xbox 360",
+  "type": "recomp",
+  "project": "Budokai3-nx",
+  "status": "released",
+  "targets": [
+    "Switch"
+  ],
+  "toolchain": "ReXGlue",
+  "notes": "Based on the Xbox 360 edition of Dragon Ball Z: Budokai HD Collection."
+}
